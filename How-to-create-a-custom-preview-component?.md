@@ -2,7 +2,7 @@ If the default file preview component and the ones for images and videos don't f
 
 ```js
 import { Component, OnInit } from '@angular/core';
-import { NgxDropzonePreviewComponent } from '../ngx-dropzone-preview.component';
+import { NgxDropzonePreviewComponent } from 'ngx-dropzone';
 import { DomSanitizer } from '@angular/platform-browser';
 
 @Component({
@@ -59,7 +59,7 @@ export class CustomDropzonePreviewComponent extends NgxDropzonePreviewComponent 
 }
 ```
 
-IMPORTANT: If you want to use your component within the dropzone project is a a default preview component.
+IMPORTANT: If you want to use your component within the dropzone project it as a default preview component.
 
 ```html
 <custom-dropzone-preview ngProjectAs="ngx-dropzone-preview">
